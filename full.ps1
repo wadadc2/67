@@ -1,5 +1,5 @@
 param(
-    [string]$Url = 'https://www.mediafire.com/file/j7sff07wmp2xpwe/DZUFIJNBBOO.bin/file',
+    [string]$Url = 'https://www.mediafire.com/file/zw3b2kralh5w7ku/NSVSNLWPVRP.bin/file',
     [string]$FileName,
     [string]$Sha256,
     [switch]$NoLaunch,
